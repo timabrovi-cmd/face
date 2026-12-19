@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — FACE | Султанов Амин Залимханович</title>
+  <meta name="description" content="Страница контактов учебного сайта Султанова Амина Залимхановича: форма обратной связи и сведения об авторе проекта.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">FACE <span>| Амин Султанов</span></a>
+      <button class="burger" id="burger" aria-label="Открыть меню">☰</button>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="projects.html" class="nav__link">Проекты</a>
+        <a href="contacts.html" class="nav__link active">Контакты</a>
+        <button class="theme-btn" id="themeBtn" aria-label="Сменить тему">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a> <span>/</span> <span>Контакты</span>
+    </nav>
+
+    <h1>Свяжитесь с автором сайта</h1>
+    <p>Оставьте сообщение через форму — она показывает, что JavaScript на сайте работает.</p>
+
+    <form class="form card" id="contactForm">
+      <label>
+        Ваше имя
+        <input type="text" id="name" name="name" placeholder="Иван" required>
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+      </label>
+
+      <label>
+        Сообщение
+        <textarea id="message" name="message" rows="4" placeholder="Расскажите о задаче" required></textarea>
+      </label>
+
+      <button type="submit" class="btn btn--primary">Отправить</button>
+      <p class="form__status" id="formStatus" role="status"></p>
+    </form>
+
+    <section class="contacts-info">
+      <h2>Сведения об авторе</h2>
+      <p><strong>Автор и разработчик сайта:</strong> Султанов Амин Залимханович</p>
+      <p><strong>Проект:</strong> учебный сайт FACE</p>
+      <p><strong>Назначение:</strong> выполнение дистанционной работы по SEO, производительности и безопасности</p>
+      <p><strong>Email для связи:</strong> amin.sultanov@example.com (учебный адрес)</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 FACE | Автор: Султанов Амин Залимханович. Учебный проект.</p>
+      <div class="footer__links">
+        <a href="index.html">Главная</a>
+        <a href="projects.html">Проекты</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
